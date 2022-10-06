@@ -1,6 +1,6 @@
 ---
 title: Huggy
-emoji: 📚
+emoji: 🐶
 colorFrom: red
 colorTo: indigo
 sdk: static
